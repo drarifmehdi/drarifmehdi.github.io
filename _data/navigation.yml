@@ -7,15 +7,32 @@
 # NOTE that only one of the CV options should be selected, the first is for the
 #      Markdown formatted page while the second is generated using JSON.
 
+# Main website navigation
+
 main:
+  - title: "Home"
+    url: /
+
   - title: "Research"
     url: /research/
 
+  - title: "Projects"
+    url: /projects/
+
   - title: "Publications"
-    url: /publications/    
+    url: /publications/
+
+  - title: "Resources"
+    url: /resources/
+
+  - title: "Teaching"
+    url: /teaching/
+
+  - title: "News"
+    url: /news/
 
   - title: "Experience"
-    url: /experience/    
-    
+    url: /experience/
+
   - title: "CV"
     url: /cv/
