@@ -8,12 +8,12 @@
 
 # Basic Site Settings
 locale                   : "en-GB"
-site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+site_theme               : "default" # The available theme options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Dr. Arif Mehdi"
 title_separator          : "-"
 name                     : &name "Dr. Arif Mehdi"
 description              : &description "Power System Protection | Artificial Intelligence | AC/DC & MVDC Networks | HVDC/MVDC | Inverter-Based Resources|Renewable Energy Integration"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : "https://drarifmehdi.github.io",
+url                      : "https://drarifmehdi.github.io"
                                                           
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "drarifmehdi/drarifmehdi.github.io"
@@ -27,10 +27,10 @@ author:
   name             : "Dr. Arif Mehdi"
   pronouns         :   
   bio              : " Marie Skłodowska-Curie Postdoctoral Fellow | Power System Protection | AI & Deep Learning for AC/DC and MVDC Networks"
-  location         : "Glasgow, United Kingdom""
+  location         : "Glasgow, United Kingdom"
   employer         : "University of Glasgow"
   uri              : "https://drarifmehdi.github.io"
-  email            : "arif.mehdi@glagow.ac.uk/mehdiarif@g.ssku.edu" 
+  email            : "mehdiarif@g.skku.edu" 
   # Academic websites
   academia         : 
   arxiv            : 
