@@ -8,9 +8,11 @@ redirect_from:
 ---
 ## Biography
 
-I am a Postdoctoral Researcher at Seoul National University of Science and Technology (SeoulTech). My research focuses on power system protection, with particular emphasis on AC/DC, MVDC, and converter-dominated power systems.
+I am a Marie Skłodowska-Curie Postdoctoral Fellow at the James Watt School of Engineering, University of Glasgow, United Kingdom.
 
-My work focuses on developing AI-driven protection methods using machine learning and deep learning for fast and reliable fault detection, classification, and location. My current research interests include MMC-based MVDC networks, inverter-based resources, hybrid AC/DC systems, and intelligent protection of future power networks.
+Before joining the University of Glasgow, I worked as a Postdoctoral Researcher at Seoul National University of Science and Technology (SeoulTech), South Korea. I received my Ph.D. in Electrical and Computer Engineering from Sungkyunkwan University (SKKU), South Korea, in 2025.
+
+My research focuses on developing intelligent, reliable and resilient protection methodologies for modern power systems. I am particularly interested in integrating artificial intelligence, advanced signal processing, and power system modelling to address protection challenges in renewable-rich and converter-dominated electrical networks.
 
 ## Research Interests
 
@@ -22,3 +24,14 @@ My work focuses on developing AI-driven protection methods using machine learnin
 - Machine Learning and Deep Learning
 - Inverter-Based Resources and Renewable Energy Integration
 - Fault Detection, Classification, and Location
+- Advanced Signal Processing for Power Systems
+- Battery Energy Storage Systems
+- Datacentre protection challenges
+- Cyber-Physical Security of Power Systems
+
+  
+## Research Collaboration
+
+
+I welcome research collaborations with academic institutions, industry partners, and prospective researchers interested in intelligent protection and the development of reliable and sustainable future power systems.
+
