@@ -26,7 +26,7 @@ My research focuses on developing intelligent, reliable and resilient protection
 - Fault Detection, Classification, and Location
 - Advanced Signal Processing for Power Systems
 - Battery Energy Storage Systems
-- Datacentre protection challenges
+- Data Centre Power Systems and Protection
 - Cyber-Physical Security of Power Systems
 
   
