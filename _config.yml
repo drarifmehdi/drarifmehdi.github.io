@@ -9,14 +9,14 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Arif Mehdi"
+title                    : &name "Dr. Arif Mehdi"
 title_separator          : "-"
-name                     : &name "Arif Mehdi"
-description              : &description "Power System Protection | Artificial Intelligence | AC/DC & MVDC Networks | MMC-HVDC | Inverter-Based Resources"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://shampulooki.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
+name                     : "Arif Mehdi"
+description              : &description "Power System Protection | Artificial Intelligence | AC/DC & MVDC Networks | HVDC/MVDC | Inverter-Based Resources|Renewable Energy Integration"   # Update this with a general description of your site, this is the default if not overridden by a page
+url                      : https://drarifmehdi.github.io # The base hostname & protocol for your site e.g. "https://drarifmehdi.github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
-repository               : "shampulooki/shampulooki.github.io"
+repository               : "drarifmehdi/drarifmehdi.github.io"
 
 # Site Author - The following control what appear as part of the author content on the side bar.
 #               If a field is blank the icon and link will not appear, otherwise it will be shown.
@@ -24,13 +24,13 @@ repository               : "shampulooki/shampulooki.github.io"
 author:
   # Biographic information
   avatar           : "profile.png.jpg"
-  name             : "Arif Mehdi"
+  name             : "Dr. Arif Mehdi"
   pronouns         :   
-  bio              : "Postdoctoral Researcher | Power System Protection | AI & Deep Learning for AC/DC and MVDC Networks"
-  location         : "Seoul, South Korea"
-  employer         : "SeoulTech"
-  uri              : 
-  email            : "mehdiarif@g.ssku.edu" 
+  bio              : " Marie Skłodowska-Curie Postdoctoral Fellow | Power System Protection | AI & Deep Learning for AC/DC and MVDC Networks"
+  location         : "Glasgow, United Kingdom""
+  employer         : "University of Glasgow"
+  uri              : "https://drarifmehdi.github.io"
+  email            : "arif.mehdi@glagow.ac.uk/mehdiarif@g.ssku.edu" 
   # Academic websites
   academia         : 
   arxiv            : 
